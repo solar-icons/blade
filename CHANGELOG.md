@@ -4,6 +4,12 @@ All notable changes to `solar-icons/blade` will be documented in this file.
 
 ## Unreleased
 
+## v2.4.1
+
+Built from @solar-icons/static 2.9.1 (+0 added, ~0 modified, -0 removed SVG files).
+
+Embed the public package registry in CLI and MCP overviews, correct Figma alias migrations and catalogue attribution, and fix the packed codemod by externalizing its runtime TypeScript dependency.
+
 ## v2.4.0
 
 Built from @solar-icons/static 2.9.0 (+2154 added, ~1092 modified, -0 removed SVG files).
